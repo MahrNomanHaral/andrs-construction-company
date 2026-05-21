@@ -1,0 +1,6 @@
+{
+  "name": "Andr's Construction Co.",
+  "description": "Premium remodeling, custom tile, and luxury construction services in Columbus, Ohio. Built with precision and a dedication to quality.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
